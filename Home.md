@@ -16,5 +16,5 @@ Welcome to the Habot wiki!
   * [Team](https://github.com/CMPUT301F21T24/CMPUT301F21T24/blob/main/doc/team.txt)
 * Part 2
   * [Product backlog](https://github.com/CMPUT301F21T24/Habot/wiki/Product-Backlog)
-  * [Story Board](https://github.com/CMPUT301F21T24/Habot/wiki/Part2-StoryBoard)
+  * [Story Board & User Interface](https://github.com/CMPUT301F21T24/Habot/wiki/Part2-StoryBoard)
 * Part 3
