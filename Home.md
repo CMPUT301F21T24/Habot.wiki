@@ -8,3 +8,5 @@ Welcome to the Habot wiki!
 | Kexun Niu  | kexun  |
 | Haowei Yu  | haowei4  |
 | Stanley Huang  | stanley4  |
+
+## Meeting time
