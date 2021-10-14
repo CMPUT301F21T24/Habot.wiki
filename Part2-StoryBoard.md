@@ -4,3 +4,4 @@
 ## Storyboard
 
 ## Storyboard without arrows
+![](https://github.com/CMPUT301F21T24/Habot/blob/main/images/UI_without_arrow.png)
