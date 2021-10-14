@@ -1,4 +1,5 @@
 # Product Backlog
+[Home](https://github.com/CMPUT301F21T24/Habot/wiki)
 ## Project 2 Product Backlog
 #### Habit
 * App needs to prompt users to add/edit/delete Habit.
