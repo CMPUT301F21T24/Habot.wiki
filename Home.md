@@ -13,6 +13,6 @@ Welcome to the Habot wiki!
 
 ## MileStone
 * Part 1
-[Team](https://github.com/CMPUT301F21T24/CMPUT301F21T24/blob/main/doc/team.txt)
+> [Team](https://github.com/CMPUT301F21T24/CMPUT301F21T24/blob/main/doc/team.txt)
 * Part 2
 * Part 3
