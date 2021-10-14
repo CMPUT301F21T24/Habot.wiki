@@ -12,3 +12,6 @@ Welcome to the Habot wiki!
 ## Meeting time
 
 ## MileStone
+* Part 1
+* Part 2
+* Part 3
