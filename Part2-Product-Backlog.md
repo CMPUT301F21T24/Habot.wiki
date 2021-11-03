@@ -10,8 +10,7 @@
 #### US 01.02.01
 * App needs to allow users to set a date to occur in particular time during every week
 
-#### US 01.03.01
-#### US 01.08.01
+#### US 01.08.01 & US 01.03.01
 * App needs to allow users to view all their Habits and their details.
 
 #### US 01.04.01
@@ -37,8 +36,7 @@ Habit List.
 #### US 02.01.01
 * App needs to allow users to denote the status(Not Done/In Progress/Done) of a Habit Event.
 
-#### US 02.05.01
-#### US 02.06.01
+#### US 02.06.01 & US 02.05.01
 * App needs to prompt users to add/edit/delete Habit
 Event.
 
