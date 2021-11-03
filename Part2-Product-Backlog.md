@@ -32,7 +32,7 @@
 * App needs to display a visual indicator for users’
 Habit List.
 
-#### Habit Event:
+## Habit Event:
 #### US 02.01.01
 * App needs to allow users to denote the status(Not Done/In Progress/Done) of a Habit Event.
 
@@ -52,7 +52,7 @@ Habit Event.
 * App needs to allow users to record device current location for a
 Habit Event.
 
-#### User & UserProfile:
+## User & UserProfile:
 #### US 03.01.01
 * App needs to allow users uniquely identifiable by
 the system
