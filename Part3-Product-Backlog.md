@@ -14,8 +14,8 @@
 + #### US 01.02.01
 + * App needs to allow users to set a time to occur in particular time during every week
 
-+ #### US 01.08.01 & US 01.03.01
-+ * App needs to allow users to view all their Habits and their details.
++ #### US 01.03.01
++ *  App needs to allow users to view their habit details.
 
 + #### US 01.04.01
 + * App needs to prompt users to edit Habit.
@@ -28,6 +28,9 @@
 
 - #### US 01.07.01
 - * App needs to allow users to check their daily Habits.
+
++ #### US 01.08.01 
++ * App needs to allow users to view all their Habits.
 
 - #### US 01.08.02
 - * App needs to allow users to rearrange their habits in the list as they wish.
