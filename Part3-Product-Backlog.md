@@ -3,8 +3,8 @@
 ## Part 3 Product Backlog
 
 ```diff
-+ this will be highlighted in green
-- this will be highlighted in red
++ Part 3 Product Backlog
+- Part 3 Product Backlog
 ```
 ## Habit
 #### US 01.01.01
