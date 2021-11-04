@@ -41,7 +41,9 @@ Habit:
 
 - #### US 01.09.01 (Risk-High)
 - * App needs to display a visual indicator for users' habit List.
+```
 
+```diff
 Habit Event:
 - #### US 02.01.01 (Risk-High)
 - * App needs to allow users to denote the status(Not Done/In Progress/Done) of a Habit Event.
@@ -67,7 +69,9 @@ Habit Event:
 
 - #### US 06.01.02 (Risk-Medium)
 - * App needs to allow users to record the device's current location for a Habit Event.
+```
 
+```diff
 User & UserProfile:
 + #### US 03.01.01 (Risk-Low)
 + * App needs to allow users uniquely identifiable by the system.
