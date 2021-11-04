@@ -45,18 +45,18 @@ NOTE:
 
 ## Habit Event:
 ```diff
-- #### US 02.01.01 (Risk-High)
-- * App needs to allow users to denote the status(Not Done/In Progress/Done) of a Habit Event.
++ #### US 02.01.01 (Risk-High)
++ * App needs to allow users to denote the status(Not Done/In Progress/Done) of a Habit Event.
 
-- #### US 02.02.01 (Risk-Medium)
-- * App needs to allow users to comment on Habit Event.
-- * App needs to restrict the comment up to 20 characters
++ #### US 02.02.01 (Risk-Medium)
++ * App needs to allow users to comment on Habit Event.
++ * App needs to restrict the comment up to 20 characters
 
 - #### US 02.03.01 (Risk-Low)
 - * App needs to allow users to upload photographs for a Habit Event.
 
-- #### US 02.04.01 (Risk-Medium)
-- * App needs to allow users to view the event detail.
++ #### US 02.04.01 (Risk-Medium)
++ * App needs to allow users to view the event detail.
 
 - #### US 02.05.01 (Risk-Medium)
 - * App needs to prompt users to edit Habit Event.
