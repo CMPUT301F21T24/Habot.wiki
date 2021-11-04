@@ -32,6 +32,6 @@ Welcome to the Habot wiki!
   * [Story Board & User Interface](https://github.com/CMPUT301F21T24/Habot/wiki/Part2-StoryBoard)
   * [CRC Card & UML diagram](https://github.com/CMPUT301F21T24/Habot/wiki/Part2-CRC-Card-&-UML-diagram)
 * Part 3
-  * [Product backlog]
-  * [Story Board & User Interface]
-  * [UML diagram]
+  * [Product backlog](https://github.com/CMPUT301F21T24/Habot/wiki/Part3-Product-Backlog)
+  * [Story Board & User Interface](https://github.com/CMPUT301F21T24/Habot/wiki/Part3-StoryBoard)
+  * [UML diagram](https://github.com/CMPUT301F21T24/Habot/wiki/Part3-UML-diagram)
