@@ -8,8 +8,8 @@
 
 ## Habit
 #### US 01.01.01
-* + App needs to prompt users to add Habit.
-* App needs to allow users to give their habits brief title, reason, and date to start.
++ * App needs to prompt users to add Habit.
++ * App needs to allow users to give their habits brief title, reason, and date to start.
 
 #### US 01.02.01
 * App needs to allow users to set a date to occur in particular time during every week
