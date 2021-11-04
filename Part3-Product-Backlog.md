@@ -7,7 +7,7 @@
 - The US we haven't done yet
 
 ## Habit
-#### US 01.01.01
++ #### US 01.01.01
 + * App needs to prompt users to add Habit.
 + * App needs to allow users to give their habits brief title, reason, and date to start.
 
