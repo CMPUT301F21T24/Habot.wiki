@@ -2,6 +2,10 @@
 [Home](https://github.com/CMPUT301F21T24/Habot/wiki)
 ## Project 3 Product Backlog
 
+```diff
++ this will be highlighted in green
+- this will be highlighted in red
+```
 ## Habit
 #### US 01.01.01
 * App needs to prompt users to add Habit.
