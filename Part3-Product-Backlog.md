@@ -3,7 +3,7 @@
 ## Project 3 Product Backlog
 
 ## Habit
-#### <font color="color: blue"> US 01.01.01 </font>
+#### US 01.01.01
 * App needs to prompt users to add Habit.
 * App needs to allow users to give their habits brief title, reason, and date to start.
 
