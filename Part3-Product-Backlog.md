@@ -4,7 +4,7 @@
 
 
 ```diff
-## NOTE:
+NOTE:
 + The US we've already DONE
 - The US we haven't done yet
 ```
