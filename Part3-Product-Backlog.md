@@ -5,10 +5,10 @@
 ```diff
 + The US we've already DONE
 - The US we haven't done yet
-```
+
 ## Habit
 #### US 01.01.01
-* App needs to prompt users to add Habit.
+* + App needs to prompt users to add Habit.
 * App needs to allow users to give their habits brief title, reason, and date to start.
 
 #### US 01.02.01
@@ -72,6 +72,8 @@ the request of following my Habits.
 #### US 05.03.01
 * App needs to allow users to view the habits and
 visual indicators of others that granted to follow.
+
+```
 ## Issued Record
 
 ### Habit
