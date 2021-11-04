@@ -50,12 +50,11 @@
 - * App needs to allow users to upload photographs for a Habit Event.
 
 - #### US 06.01.02
-- * App needs to allow users to record device's current location for a Habit Event.
+- * App needs to allow users to record the device's current location for a Habit Event.
 
 ## User & UserProfile:
 + #### US 03.01.01
-+ * App needs to allow users uniquely identifiable by
-the system
++ * App needs to allow users uniquely identifiable by the system
 
 - #### US 05.01.01
 - * App needs to allow users to pull requests to follow others’ Habits(all).
