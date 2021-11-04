@@ -1,6 +1,6 @@
 # Product Backlog
 [Home](https://github.com/CMPUT301F21T24/Habot/wiki)
-## Project 3 Product Backlog
+## Part 3 Product Backlog
 
 ```diff
 + this will be highlighted in green
