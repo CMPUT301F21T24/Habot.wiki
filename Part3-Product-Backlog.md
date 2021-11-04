@@ -42,15 +42,21 @@
 - #### US 02.01.01
 - * App needs to allow users to denote the status(Not Done/In Progress/Done) of a Habit Event.
 
-- #### US 02.06.01 & US 02.05.01
-- * App needs to prompt users to add/edit/delete Habit Event.
-
 - #### US 02.02.01
 - * App needs to allow users to comment on Habit Event.
 - * App needs to restrict the comment up to 20 characters
 
 - #### US 02.03.01
 - * App needs to allow users to upload photographs for a Habit Event.
+
+- #### US 02.04.01
+- * App needs to allow users to view the event detail.
+
+- #### US 02.05.01
+- * App needs to prompt users to edit Habit Event.
+
+- #### US 02.06.01
+- * App needs to prompt users to delete Habit Event.
 
 - #### US 06.01.02
 - * App needs to allow users to record the device's current location for a Habit Event.
