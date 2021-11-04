@@ -2,11 +2,14 @@
 [Home](https://github.com/CMPUT301F21T24/Habot/wiki)
 ## Part 3 Product Backlog
 
-## NOTE:
+
 ```diff
+## NOTE:
 + The US we've already DONE
 - The US we haven't done yet
+```
 
+```diff
 ## Habit
 + #### US 01.01.01 (Risk-Low)
 + * App needs to prompt users to add Habit.
