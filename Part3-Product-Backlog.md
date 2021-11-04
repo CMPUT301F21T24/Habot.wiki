@@ -2,6 +2,7 @@
 [Home](https://github.com/CMPUT301F21T24/Habot/wiki)
 ## Part 3 Product Backlog
 
+## NOTE:
 ```diff
 + The US we've already DONE
 - The US we haven't done yet
