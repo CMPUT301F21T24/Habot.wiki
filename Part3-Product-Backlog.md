@@ -3,8 +3,8 @@
 ## Part 3 Product Backlog
 
 ```diff
-+ Part 3 Product Backlog
-- Part 3 Product Backlog
++ The US we've already DONE
+- The US we haven't done yet
 ```
 ## Habit
 #### US 01.01.01
