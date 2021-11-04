@@ -9,8 +9,8 @@ NOTE:
 - The US we haven't done yet
 ```
 
+## Habit:
 ```diff
-Habit:
 + #### US 01.01.01 (Risk-Low)
 + * App needs to prompt users to add Habit.
 + * App needs to allow users to give their habits brief title, reason, and date to start.
@@ -43,8 +43,8 @@ Habit:
 - * App needs to display a visual indicator for users' habit List.
 ```
 
+## Habit Event:
 ```diff
-Habit Event:
 - #### US 02.01.01 (Risk-High)
 - * App needs to allow users to denote the status(Not Done/In Progress/Done) of a Habit Event.
 
@@ -71,8 +71,8 @@ Habit Event:
 - * App needs to allow users to record the device's current location for a Habit Event.
 ```
 
+## User & UserProfile:
 ```diff
-User & UserProfile:
 + #### US 03.01.01 (Risk-Low)
 + * App needs to allow users uniquely identifiable by the system.
 
