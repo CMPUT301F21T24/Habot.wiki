@@ -42,7 +42,7 @@
 - #### US 02.01.01
 - * App needs to allow users to denote the status(Not Done/In Progress/Done) of a Habit Event.
 
-- #### US 02.02.01
+- #### US 02.02.01 (Risk-Medium)
 - * App needs to allow users to comment on Habit Event.
 - * App needs to restrict the comment up to 20 characters
 
