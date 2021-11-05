@@ -7,16 +7,17 @@
 NOTE:
 + The US we've already DONE
 - The US we haven't done yet
+() update part
 ```
 
 ## Habit:
 ```diff
 + #### US 01.01.01 (Risk-Low)
 + * App needs to prompt users to add Habit.
-+ * App needs to allow users to give their habits brief title, reason, and date to start.
++ * App needs to allow users to give their habits brief title, reason, date to start (and whether it is public or private).
 
-+ #### US 01.02.01 (Risk-Medium)
-+ * App needs to allow users to set a time to occur in particular time everyday
+- #### US 01.02.01 (Risk-Medium)
+- * App needs to allow users to (have a plan for what days of the week a habit should regularly occur).
 
 + #### US 01.03.01 (Risk-Low)
 + *  App needs to allow users to view their habit details.
@@ -37,7 +38,7 @@ NOTE:
 + * App needs to allow users to view all their Habits.
 
 - #### US 01.08.02 (Risk-High)
-- * App needs to allow users to rearrange their habits in the list as they wish.
+- * App needs to allow users to (rearrange their habits in the list as they wish).
 
 - #### US 01.09.01 (Risk-High)
 - * App needs to display a visual indicator for users' habit List.
@@ -54,6 +55,9 @@ NOTE:
 
 - #### US 02.03.01 (Risk-Low)
 - * App needs to allow users to upload photographs for a Habit Event.
+
+- ### US 02.03.02 (risk-highest)
+- * App needs to allow users to (use the camera to upload the photographs).
 
 + #### US 02.04.01 (Risk-Medium)
 + * App needs to allow users to view the event detail.
