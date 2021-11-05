@@ -30,8 +30,8 @@ NOTE:
 + #### US 01.06.01 (Risk-Low)
 + * App needs to restrict the habits title up to 20 characters and reason up to 30 characters
 
-- #### US 01.07.01 (Risk-Low)
-- * App needs to allow users to check their daily Habits.
++ #### US 01.07.01 (Risk-Low)
++ * App needs to allow users to check their daily Habits.
 
 + #### US 01.08.01 (Risk-Low)
 + * App needs to allow users to view all their Habits.
