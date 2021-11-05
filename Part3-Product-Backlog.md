@@ -37,8 +37,8 @@ NOTE:
 + #### US 01.08.01 (Risk-Low)
 + * App needs to allow users to view all their Habits.
 
-- #### US 01.08.02 (Risk-High)
-- * App needs to allow users to (rearrange their habits in the list as they wish).
++ #### US 01.08.02 (Risk-High)
++ * App needs to allow users to (rearrange their habits in the list as they wish).
 
 - #### US 01.09.01 (Risk-High)
 - * App needs to display a visual indicator for users' habit List.
