@@ -24,8 +24,8 @@ NOTE:
 + #### US 01.04.01 (Risk-Low)
 + * App needs to prompt users to edit Habit.
 
-+ #### US 01.05.01 (Risk-Low)
-+ * App needs to prompt users to delete Habit.
+- #### US 01.05.01 (Risk-Low)
+- * App needs to prompt users to delete Habit (delete any corresponding habit event)
 
 + #### US 01.06.01 (Risk-Low)
 + * App needs to restrict the habits title up to 20 characters and reason up to 30 characters
@@ -58,11 +58,11 @@ NOTE:
 + #### US 02.04.01 (Risk-Medium)
 + * App needs to allow users to view the event detail.
 
-- #### US 02.05.01 (Risk-Medium)
-- * App needs to prompt users to edit Habit Event.
++ #### US 02.05.01 (Risk-Medium)
++ * App needs to prompt users to edit Habit Event.
 
-- #### US 02.06.01 (Risk-Medium)
-- * App needs to prompt users to delete Habit Event.
++ #### US 02.06.01 (Risk-Medium)
++ * App needs to prompt users to delete Habit Event.
 
 - #### US 06.01.01 (Risk-Medium)
 - * App needs to allow users to add an optional location to the event.
