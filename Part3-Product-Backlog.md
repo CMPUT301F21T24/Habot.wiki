@@ -64,7 +64,7 @@ NOTE:
 + * App needs to allow users to view the event detail.
 
 + #### US 02.05.01 (Risk-Medium)
-+ * App needs to prompt users to edit Habit Event.
++ * App needs to prompt users to edit Habit Events.
 
 + #### US 02.06.01 (Risk-Medium)
 + * App needs to prompt users to delete Habit Event.
