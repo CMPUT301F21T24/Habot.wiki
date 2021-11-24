@@ -1,7 +1,7 @@
 # Product Backlog
 [Home](https://github.com/CMPUT301F21T24/Habot/wiki)
 ## Part 4 Product Backlog
-Current 14/23
+Current 16/23
 
 
 ```diff
