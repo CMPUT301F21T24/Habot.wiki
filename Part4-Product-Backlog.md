@@ -54,11 +54,11 @@ NOTE:
 + * App needs to allow users to comment on Habit Event.
 + * App needs to restrict the comment up to 20 characters
 
-- #### US 02.03.01 (Risk-Low)
-- * App needs to allow users to upload photographs for a Habit Event.
++ #### US 02.03.01 (Risk-Low)
++ * App needs to allow users to upload photographs for a Habit Event.
 
-- ### US 02.03.02 (risk-highest)
-- * App needs to allow users to (use the camera to upload the photographs).
++ ### US 02.03.02 (risk-highest)
++ * App needs to allow users to (use the camera to upload the photographs).
 
 + #### US 02.04.01 (Risk-Medium)
 + * App needs to allow users to view the event detail.
