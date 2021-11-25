@@ -14,7 +14,7 @@ NOTE:
 ## Habit:
 ```diff
 + #### US 01.01.01 (Risk-Low)
-+ * App needs to prompt users to add Habit.
++ * App needs to prompt users to add Habit. 
 + * App needs to allow users to give their habits brief title, reason, date to start (and whether it is public or private).
 
 - #### US 01.02.01 (Risk-Medium)
