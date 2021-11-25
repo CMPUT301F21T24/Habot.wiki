@@ -101,4 +101,4 @@ NOTE:
 
 ### [कोई संस्करण नहीं](https://github.com/CMPUT301F21T24/Habot/wiki/App-Manual-HI)
 
-![](https://github.com/CMPUT301F21T24/Habot/blob/main/images/APP-MANUAL.pdf)
+![](https://github.com/CMPUT301F21T24/Habot/blob/main/images/APPMANUAL.pdf)
