@@ -19,7 +19,7 @@ When the users press the TODAY HABIT button in the Menu, users will be able to v
 
 The blue button on the left top corner is the button redirected back to the menu page.
 
-** (US 01.03.01)**
+**(US 01.03.01)**
 When the users press the HABIT DETAIL button in the Menu, users will be able to see all of their habit that has been recorded in the list.
 
 **(US 01.08.02)**
