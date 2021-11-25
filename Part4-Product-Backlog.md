@@ -17,8 +17,8 @@ NOTE:
 + * App needs to prompt users to add Habit. 
 + * App needs to allow users to give their habits brief title, reason, date to start (and whether it is public or private).
 
-- #### US 01.02.01 (Risk-Medium)
-- * App needs to allow users to (have a plan for what days of the week a habit should regularly occur).
++ #### US 01.02.01 (Risk-Medium)
++ * App needs to allow users to (have a plan for what days of the week a habit should regularly occur).
 
 + #### US 01.03.01 (Risk-Low)
 + *  App needs to allow users to view their habit details.
@@ -41,8 +41,8 @@ NOTE:
 + #### US 01.08.02 (Risk-High)
 + * App needs to allow users to (rearrange their habits in the list as they wish).
 
-- #### US 01.09.01 (Risk-High)
-- * App needs to display a visual indicator for users' habit List.
++ #### US 01.09.01 (Risk-High)
++ * App needs to display a visual indicator for users' habit List.
 ```
 
 ## Habit Event:
@@ -69,11 +69,11 @@ NOTE:
 + #### US 02.06.01 (Risk-Medium)
 + * App needs to prompt users to delete Habit Event.
 
-- #### US 06.01.01 (Risk-Medium)
-- * App needs to allow users to add an optional location to the event.
++ #### US 06.01.01 (Risk-Medium)
++ * App needs to allow users to add an optional location to the event.
 
-- #### US 06.01.02 (Risk-Medium)
-- * App needs to allow users to record the device's current location for a Habit Event.
++ #### US 06.01.02 (Risk-Medium)
++ * App needs to allow users to record the device's current location for a Habit Event.
 ```
 
 ## User & UserProfile:
@@ -81,8 +81,8 @@ NOTE:
 + #### US 03.01.01 (Risk-Low)
 + * App needs to allow users uniquely identifiable by the system.
 
-- #### US 05.01.01 (Risk-Medium)
-- * App needs to allow users to pull requests to follow others’ Habits(all).
++ #### US 05.01.01 (Risk-Medium)
++ * App needs to allow users to pull requests to follow others’ Habits(all).
 
 - #### US 05.02.01 (Risk-High)
 - * App needs to prompt users to grant or deny others’ the request of following my Habits.
