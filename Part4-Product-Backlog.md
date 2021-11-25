@@ -91,12 +91,12 @@ NOTE:
 - * App needs to allow users to view the habits and visual indicators of others that granted to follow.
 
 ```
-## Issued Record
+## APP Backlog Description with US.
 
-### Habit
+### ENGLISH VERSION
 
-### Habit Event
+### version française
 
-### UserProfile
+### 中文版本
 
-### Request
+### कोई संस्करण नहीं
