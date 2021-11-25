@@ -24,6 +24,7 @@ Welcome to the Habot wiki!
   * [2021-11-3](https://github.com/CMPUT301F21T24/Habot/wiki/Meeting-2021-11-3)
   * [2021-11-10](https://github.com/CMPUT301F21T24/Habot/wiki/Meeting-2021-11-10)
   * [2021-11-19](https://github.com/CMPUT301F21T24/Habot/wiki/Meeting-2021-11-19)
+  * [2021-11-21](https://github.com/CMPUT301F21T24/Habot/wiki/Meeting-2021-11-21)
   
 
 
