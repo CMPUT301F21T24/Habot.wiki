@@ -3,6 +3,16 @@
 ## Part 4 Product Backlog
 Current 23/23
 
+## APP Backlog Description with US.
+
+### [ENGLISH VERSION](https://github.com/CMPUT301F21T24/Habot/wiki/App-Manual-ENG)
+
+### [version française](https://github.com/CMPUT301F21T24/Habot/wiki/App-Manual-FR)
+
+### [中文版本](https://github.com/CMPUT301F21T24/Habot/wiki/App-Manual-CN)
+
+### [कोई संस्करण नहीं](https://github.com/CMPUT301F21T24/Habot/wiki/App-Manual-HI)
+
 
 ```diff
 NOTE:
@@ -91,14 +101,3 @@ NOTE:
 + * App needs to allow users to view the habits and visual indicators of others that granted to follow.
 
 ```
-## APP Backlog Description with US.
-
-### [ENGLISH VERSION](https://github.com/CMPUT301F21T24/Habot/wiki/App-Manual-ENG)
-
-### [version française](https://github.com/CMPUT301F21T24/Habot/wiki/App-Manual-FR)
-
-### [中文版本](https://github.com/CMPUT301F21T24/Habot/wiki/App-Manual-CN)
-
-### [कोई संस्करण नहीं](https://github.com/CMPUT301F21T24/Habot/wiki/App-Manual-HI)
-
-![](https://github.com/CMPUT301F21T24/Habot/blob/main/images/APPMANUAL.pdf)
