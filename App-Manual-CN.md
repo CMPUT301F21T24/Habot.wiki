@@ -1,98 +1,78 @@
 [Return to Backlog](https://github.com/CMPUT301F21T24/Habot/wiki/Part4-Product-Backlog)
 
-## HABOT APP MANUAL - ENGLISH VERSION
+## HABOT应用程序手册 <中文版>
 
-When the users press the app icon, the users will be directed to the Sign In Page.
+当用户按下应用程序图标时，用户将被引导到登录⻚面。
 
 ``` diff
 + (US 03.01.01)
 ```
-In the Sign In Page, there is our app name, username input area, password input area, LOGIN button, 
-and the SIGN UP button, from the top respectively.
-
-The users will be required to use the keyboard to enter a unique username and its password to be uniquely identified by the app; 
-If the users do not have an account or username, users can press the SIGN UP.
-
-After pressing the SIGN UP button, the users will be able to enter the username and password. 
-The CLEAR button will clear all the characters in both input areas; Once the users press the CONFIRM button, 
-if the username is taken by somebody else or is empty(null), warning messages will be displayed on the screen;
-an Empty password is also not allowed. If the users want to quit creating an account, 
-just press the blue return button on the left top corner. 
-The return button and CONFIRM button both will direct the user back to the Sign In Page.
-Once the user enters an existing and correct username and password, 
-then the users will need to use a finger or cursor to press the LOGIN button.
-
-When the users in the Menu Page. There are Today Habit, Habit Detail, Habit Event,
-Followers and Following Button, from the top respectively.
+在登录⻚面中，从顶部分别显示我们的应用程序名称、用户名输入区、密码输入区、登录
+按钮和注册按钮。
+用户需要使用键盘输入唯一的用户名和密码，以便应用程序唯一识别;如果用户没有帐户 或用户名，则用户可以按“注册”。
+按下注册按钮后，用户将能够输入用户名和密码。清除按钮将清除两个输入区域中的所有 字符;一旦用户按下确认按钮，如果用户名被他人使用或为空(null)，屏幕上将显示警 告消息;也不允许使用空密码。如果用户想退出创建帐户，只需按下左上⻆的蓝色返回按 钮。返回按钮和确认按钮都将引导用户返回登录⻚面。
+一旦用户输入了现有的正确用户名和密码，用户就需要用手指或光标按下登录按钮。
+当用户进入菜单⻚面时。从顶部分别有今日习惯、习惯细节、习惯事件、追随者和跟随按
+钮。
 
 ``` diff
 + (US 01.07.01) (US 01.09.01)
 ```
-When the users press the TODAY HABIT button in the Menu, users will be able to view today's habits. 
-It is a list to show the content, on the left side of the list shows the name of the habits, 
-and on the right of the list is the visual indicators to show the progress of habits event has done 
-because a habit can have multiple habit events a different time.
+当用户按下菜单中的“今天的习惯”按钮时，用户将能够查看今天的习惯。它是一个列 表，用于显示内容，列表左侧显示习惯的名称，列表右侧是视觉指示器，用于显示习惯事 件的进度，因为一个习惯可以有不同时间的多个习惯事件。
+左上⻆的蓝色按钮是重定向回菜单⻚面的按钮。
 
-The blue button on the left top corner is the button redirected back to the menu page.
 
 ``` diff
 + (US 01.03.01)
 ```
-When the users press the HABIT DETAIL button in the Menu, users will be able to see all 
-of their habit that has been recorded in the list.
+当用户按下菜单中的习惯详细信息按钮时，用户将能够看到列表中记录的所有习惯。
 
 ``` diff
 + (US 01.08.02)
 ```
-The app also allows users to rearrange the order of habits, users just need to enter 
-two names of habits and tap on the swap, then two of the habits will switch their position.
-
-On the left side of the list, it shows the habit name and the visual indicators on the right side of the list.
+该应用程序还允许用户重新排列习惯的顺序，用户只需输入两个习惯的名称并点击交换，
+然后其中两个习惯将切换位置。
+在列表的左侧，它在列表的右侧显示习惯名称和视觉指示器。
 
 ``` diff
 + (US 01.01.01) (US 01.02.01) (US 01.06.01)
 ```
-At the bottom, there is an ADD NEW HABIT button, this will allow the users to add a new habit. 
-When users tap the button, they will be directed to Add New Habit Page. On this page, there are Habit Name,
-Habit Description, Day to Start, Days selection, and Privacy Button from the top respectively. 
-Users can tap the DAY TO START button to select a date to start this habit, and the day of a week to execute the habit. 
-The Privacy button will allow users to set the privacy of this habit, other users will only be able to see your public status habits. 
-There are two buttons at the bottom, CANCEL and ADD button; When the users tap the CANCEL button, 
-the user will decline to add new habit, and will be directed back to Habit Detail Page; 
-When users press the ADD button, they will be directed back to Habit Detail Page and is able to see a newly added habit in the list.
-Note: the Habit name length and Reason length are restricted to be 20 and 30 characters respectively.
+在底部，有一个添加新习惯按钮，这将允许用户添加新习惯。当用户点击按钮时，他们将 被引导到添加新习惯⻚面。在这个⻚面上，从顶部分别有习惯名称、习惯描述、开始日 期、日期选择和隐私按钮。用户可以点击DAY TO START(开始日期)按钮，选择开始 此习惯的日期，以及一周中执行此习惯的日期。隐私按钮将允许用户设置此习惯的隐私， 其他用户将只能查看您的公共状态习惯。底部有两个按钮，取消和添加按钮;当用户点击 取消按钮时，用户将拒绝添加新习惯，并将被引导回习惯详细信息⻚面;当用户按下添加 按钮时，他们将被引导回习惯详细信息⻚面，并且能够在列表中看到新添加的习惯。
+注意:习惯名称⻓度和原因⻓度分别限制为20和30个字符。
+
 
 ``` diff
 + (US 01.04.01) (US 01.05.01)
 ```
-In the Habit Detail Page, when users tap on every individual habit, they can view the detail of this habit, and they can edit the details in the habit as they want(except Habit Name, because you can add a new habit of a different name if you want a different habit name) When the users tap on the DELETE button at the bottom, the habit will be deleted from the list.
-When users tap on the blue return button on the left top corner, they will be taken back to Menu Page.
+在习惯详细信息⻚面中，当用户点击每个习惯时，他们可以查看该习惯的详细信息，并且
+当用户点击底部的删除按钮时，他们可以根据需要编辑该习惯中的详细信息(除了习惯名
+称，因为如果您想要不同的习惯名称，您可以添加不同名称的新习惯)，该习惯将从列表
+中删除。
 
 ``` diff
 + (US 02.01.01) (US 02.02.01) (US 02.03.01)
 + (US 02.03.02) (US 06.01.01) (US 06.01.02)
 ```
-When the users press the Habit Event Button, users will be able to see the Habit Event that is created by users, which will display the Habit Name and the Habit Event Time;
-
-The button at the bottom is an Add New Habit Event Button, which is able to allow users to add a habit event depending on the existing habit. In the Add New Habit Event, users are allowed to add an optional geolocation users tap on the ADD LOCATION button, and users will be able to add an optional image to the Habit Event once they click on the ADD IMAGE button. The Status needs to be set manually by the users, it just indicates the three statuses of this habit event. Note: the length of the comment is restricted to 20 characters, and time is always required. When users tap on the UPLOAD button, this new habit event will be displayed on the habit event list; And if the users press the CANCEL button, this action will be considered as giving up adding a new habit event.
+当用户按下习惯事件按钮时，可以看到用户创建的习惯事件，显示习惯名称和习惯事件时
+间;
+底部的按钮是添加新习惯事件按钮，允许用户根据现有习惯添加习惯事件。在“添加新习 惯”事件中，允许用户添加可选的地理位置。用户点击“添加位置”按钮，一旦单击“添加 图像”按钮，就可以向习惯事件添加可选图像。状态需要用户手动设置，只表示此习惯事 件的三种状态。注意:注释的⻓度限制为20个字符，并且始终需要时间。当用户点击上 传按钮时，此新习惯事件将显示在习惯事件列表中;如果用户按下取消按钮，此操作将被 视为放弃添加新习惯事件。
 
 ``` diff
 + (US 02.04.01) (US 02.05.01) (US 02.06.01)
 ```
-When the users in the Habit Event Page, and when the users press on every individual habit event, users will be directed to the habit event detail page, it will display the habit event image, Comment, Geolocation, Status and time of the habit event, the users will be able to edit some details. When users click on the DELETE button, this habit event will be deleted; the UPDATE button is to save the changed details.
-When the users press the blue return button on the left top corner, it will go to the Menu page.
-
+当用户进入习惯事件⻚面，并且当用户按下每个单独的习惯事件时，用户将被引导到习惯 事件详细信息⻚面，它将显示习惯事件图像、评论、地理位置、状态和习惯事件的时间， 用户将能够编辑一些详细信息。当用户点击删除按钮时，此习惯事件将被删除;“更新” 按钮用于保存更改的详细信息。
+当用户按下左上⻆的蓝色返回按钮时，它将进入菜单⻚面。
 ```diff
 + (US 05.02.01) (US 05.03.01)
 ```
-Tap the FOLLOWERS button on the Menu, here will display the followers of yours, which means they are granted to browse your public habits and add them to their own habit list.
-
-When the users press the PENDING button at the bottom, there are unresolved requests sent from other users, here the users can choose to grant or deny the requests.
-When the users press the blue return button on the left top corner, it will go to the Menu page.
+点击菜单上的追随者按钮，这里将显示您的追随者，这意味着他们可以浏览您的公共习惯
+并将其添加到自己的习惯列表中。
+当用户按下底部的挂起按钮时，其他用户发送了未解决的请求，用户可以在此处选择批准
+或拒绝请求。
+当用户按下左上⻆的蓝色返回按钮时，它将进入菜单⻚面。
 
 ```diff
 + (US 05.01.01)
 ```
-Tap the FOLLOWING button on the Menu, here will display the users you are following which means you are granted to browse their public habits and add them to your own habit list. When the users press the REQUEST button at the bottom, you can search for the Username of other users to pull a request to them.
-
-When the users press the blue return button on the left top corner, it will go to the Menu page.
+点击菜单上的以下按钮，此处将显示您正在跟踪的用户，这意味着您有权浏览他们的公共 习惯，并将他们添加到您自己的习惯列表中。当用户按下底部的“请求”按钮时，您可以 搜索其他用户的用户名以向他们发送请求。
+当用户按下左上⻆的蓝色返回按钮时，它将进入菜单⻚面。
