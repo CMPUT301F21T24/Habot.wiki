@@ -91,7 +91,7 @@ When the users press the PENDING button at the bottom, there are unresolved requ
 When the users press the blue return button on the left top corner, it will go to the Menu page.
 
 ```diff
-(US 05.01.01)
++ (US 05.01.01)
 ```
 Tap the FOLLOWING button on the Menu, here will display the users you are following which means you are granted to browse their public habits and add them to your own habit list. When the users press the REQUEST button at the bottom, you can search for the Username of other users to pull a request to them.
 
