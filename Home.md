@@ -44,3 +44,5 @@ Welcome to the Habot wiki!
   * [UML diagram](https://github.com/CMPUT301F21T24/Habot/wiki/Part3-UML-diagram)
 * Part 4
   * [Product backlog](https://github.com/CMPUT301F21T24/Habot/wiki/Part4-Product-Backlog)
+  * [Story Board & User Interface](https://github.com/CMPUT301F21T24/Habot/wiki/Part4-StoryBoard)
+  * [UML diagram](https://github.com/CMPUT301F21T24/Habot/wiki/Part4-UML-diagram)
