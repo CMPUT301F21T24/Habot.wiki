@@ -9,7 +9,7 @@ Welcome to the Habot wiki!
 | Haowei Yu  | haowei4  |
 | Stanley Huang  | stanley4  |
 
-## Meeting time
+## Meeting Record
   * [2021-09-22](https://github.com/CMPUT301F21T24/Habot/wiki/Meeting-2021-09-22)
   * [2021-09-28](https://github.com/CMPUT301F21T24/Habot/wiki/Meeting-2021-09-28)
   * [2021-10-02](https://github.com/CMPUT301F21T24/Habot/wiki/Meeting-2021-10-02)
