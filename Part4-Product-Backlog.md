@@ -84,8 +84,8 @@ NOTE:
 + #### US 05.01.01 (Risk-Medium)
 + * App needs to allow users to pull requests to follow others’ Habits(all).
 
-- #### US 05.02.01 (Risk-High)
-- * App needs to prompt users to grant or deny others’ the request of following my Habits.
++ #### US 05.02.01 (Risk-High)
++ * App needs to prompt users to grant or deny others’ the request of following my Habits.
 
 - #### US 05.03.01 (Risk-High)
 - * App needs to allow users to view the habits and visual indicators of others that granted to follow.
