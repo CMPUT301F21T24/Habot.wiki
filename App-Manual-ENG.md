@@ -4,7 +4,7 @@
 
 When the users press the app icon, the users will be directed to the Sign In Page.
 ```
-++ #### (US 03.01.01)
+#### (US 03.01.01)
 ```
 In the Sign In Page, there is our app name, username input area, password input area, LOGIN button, 
 and the SIGN UP button, from the top respectively.
