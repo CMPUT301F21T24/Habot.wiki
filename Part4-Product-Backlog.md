@@ -87,8 +87,8 @@ NOTE:
 + #### US 05.02.01 (Risk-High)
 + * App needs to prompt users to grant or deny others’ the request of following my Habits.
 
-- #### US 05.03.01 (Risk-High)
-- * App needs to allow users to view the habits and visual indicators of others that granted to follow.
++ #### US 05.03.01 (Risk-High)
++ * App needs to allow users to view the habits and visual indicators of others that granted to follow.
 
 ```
 ## APP Backlog Description with US.
