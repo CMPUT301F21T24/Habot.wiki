@@ -1,12 +1,10 @@
 [Return to Backlog](https://github.com/CMPUT301F21T24/Habot/wiki/Part4-Product-Backlog)
 
-## HABOT APP MANUAL
-
-## ENGLISH VERSION
+## HABOT APP MANUAL - ENGLISH VERSION
 
 When the users press the app icon, the users will be directed to the Sign In Page.
 
-**(US 03.01.01)**
+#### (US 03.01.01)
 In the Sign In Page, there is our app name, username input area, password input area, LOGIN button, and the SIGN UP button, from the top respectively.
 
 The users will be required to use the keyboard to enter a unique username and its password to be uniquely identified by the app; If the users do not have an account or username, users can press the SIGN UP.
