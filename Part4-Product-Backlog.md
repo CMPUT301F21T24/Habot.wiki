@@ -1,7 +1,8 @@
 # Product Backlog
 [Home](https://github.com/CMPUT301F21T24/Habot/wiki)
 ## Part 4 Product Backlog
-Current 23/23
+
+Progress: Current 23/23 100%
 
 ## APP Backlog Description with US.
 
