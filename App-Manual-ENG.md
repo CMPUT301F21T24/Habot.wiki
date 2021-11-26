@@ -5,9 +5,11 @@
 When the users press the app icon, the users will be directed to the Sign In Page.
 
 #### (US 03.01.01)
-In the Sign In Page, there is our app name, username input area, password input area, LOGIN button, and the SIGN UP button, from the top respectively.
+In the Sign In Page, there is our app name, username input area, password input area, LOGIN button, 
+and the SIGN UP button, from the top respectively.
 
-The users will be required to use the keyboard to enter a unique username and its password to be uniquely identified by the app; If the users do not have an account or username, users can press the SIGN UP.
+The users will be required to use the keyboard to enter a unique username and its password to be uniquely identified by the app; 
+If the users do not have an account or username, users can press the SIGN UP.
 
 After pressing the SIGN UP button, the users will be able to enter the username and password. The CLEAR button will clear all the characters in both input areas; Once the users press the CONFIRM button, if the username is taken by somebody else or is empty(null), warning messages will be displayed on the screen; an Empty password is also not allowed. If the users want to quit creating an account, just press the blue return button on the left top corner. The return button and CONFIRM button both will direct the user back to the Sign In Page.
 Once the user enters an existing and correct username and password, then the users will need to use a finger or cursor to press the LOGIN button.
