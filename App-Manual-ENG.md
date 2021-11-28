@@ -1,6 +1,6 @@
 [Return to Backlog](https://github.com/CMPUT301F21T24/Habot/wiki/Part4-Product-Backlog)
 
-## HABOT APP MANUAL - ENGLISH VERSION
+## HABOT APP MANUAL - <ENGLISH VERSION>
 
 When the users press the app icon, the users will be directed to the Sign In Page.
 
