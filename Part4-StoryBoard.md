@@ -4,6 +4,6 @@
 ## Storyboard
 
 ## Storyboard with arrows
-![](https://github.com/CMPUT301F21T24/Habot/blob/main/images/Part4UIwithArrow.jpg)
+![](https://github.com/CMPUT301F21T24/Habot/blob/main/images/Part4UiwithArrow.jpg)
 ## Storyboard without arrows
 ![](https://github.com/CMPUT301F21T24/Habot/blob/main/images/Part4UI.jpg)
