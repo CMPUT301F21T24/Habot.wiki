@@ -1,8 +1,6 @@
 # Part 4 UML diagram
 [Home](https://github.com/CMPUT301F21T24/Habot/wiki)
 
-[Link to UML diagram](https://lucid.app/lucidchart/3b1b4e92-2fd1-4755-92d9-4b8c5c3a9ce3/view?page=HWEp-vi-RSFO&invitationId=inv_50142ddf-d91b-455e-820d-f1fedf775071#)
+[Click to download UML diagram](https://lucid.app/publicSegments/view/a36f783d-6b24-4683-ad86-d7e10a59dad2)
 
 ![](https://github.com/CMPUT301F21T24/Habot/blob/main/images/Part4UML.pdf)
-
-##### [Click here to download](https://github.com/CMPUT301F21T24/Habot/blob/main/images/Part4UML.pdf)
