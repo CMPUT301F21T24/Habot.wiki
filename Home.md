@@ -7,7 +7,6 @@ Welcome to the Habot wiki!
 | Wenhao Cao  | wcao4  |
 | Kexun Niu  | kexun  |
 | Haowei Yu  | haowei4  |
-| Stanley Huang  | stanley4  |
 
 ![](https://github.com/CMPUT301F21T24/Habot/blob/main/images/301.jpg)
 
